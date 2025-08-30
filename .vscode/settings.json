@@ -1,0 +1,6 @@
+{
+    "files.encoding": "utf8",
+    "wake.compiler.solc.remappings": [
+        "forge-std/=lib/forge-std/src/"
+    ]
+}
